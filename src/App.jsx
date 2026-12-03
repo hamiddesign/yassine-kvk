@@ -128,7 +128,6 @@ const KvKortrijkLogo = ({ className = 'w-9 h-9' }) => {
       <defs>
         <path id={arcId} d="M 32,115 A 78,78 0 0,0 188,115" />
       </defs>
-      {/* Couronne géométrique rouge au sommet */}
       <circle cx="110" cy="14" r="9" fill="#ffffff" stroke="#e10613" strokeWidth="4" />
       <polygon
         points="68,36 80,26 95,26 101,21 119,21 125,26 140,26 152,36 140,52 80,52"
@@ -140,11 +139,9 @@ const KvKortrijkLogo = ({ className = 'w-9 h-9' }) => {
       <polygon points="84,48 92,33 102,33 96,48" fill="none" stroke="#e10613" strokeWidth="3.5" />
       <polygon points="136,48 128,33 118,33 124,48" fill="none" stroke="#e10613" strokeWidth="3.5" />
 
-      {/* Cercle extérieur rouge */}
       <circle cx="110" cy="118" r="90" fill="#e10613" />
       <circle cx="110" cy="118" r="72" fill="#ffffff" />
 
-      {/* Bouclier blanc avec bordure rouge */}
       <path
         d="M52,55 H168 V126 C168,162 110,185 110,185 C110,185 52,162 52,126 Z"
         fill="#ffffff"
@@ -152,13 +149,11 @@ const KvKortrijkLogo = ({ className = 'w-9 h-9' }) => {
         strokeWidth="5"
       />
 
-      {/* Grand chevron rouge central */}
       <path
         d="M54,132 L103,57 H117 L166,132 L152,155 L110,92 L68,155 Z"
         fill="#e10613"
       />
 
-      {/* Lettres K V K */}
       <text x="64" y="92" fill="#e10613" fontSize="30" fontWeight="900" fontFamily="sans-serif">
         K
       </text>
@@ -169,7 +164,6 @@ const KvKortrijkLogo = ({ className = 'w-9 h-9' }) => {
         V
       </text>
 
-      {/* Inscription circulaire blanche */}
       <text fill="#ffffff" fontSize="9.2" fontWeight="800" letterSpacing="1.3" fontFamily="sans-serif">
         <textPath href={`#${arcId}`} startOffset="50%" textAnchor="middle">
           KONINKLIJKE VOETBALCLUB KORTRIJK
@@ -188,48 +182,31 @@ const YassinePortraitSvg = ({ className = 'w-full h-full' }) => (
         <stop offset="100%" stopColor="#450a0a" />
       </linearGradient>
     </defs>
-    {/* Fond rouge studio */}
     <rect width="200" height="200" fill="url(#kvkBgGrad)" />
-
-    {/* Maillot rayé rouge & blanc KV Kortrijk */}
     <path d="M28,200 C32,148 64,134 100,134 C136,134 168,148 172,200 Z" fill="#ffffff" />
-    {/* Bandes rouges verticales */}
     <path d="M52,144 L74,138 L74,200 L44,200 Z" fill="#dc2626" />
     <path d="M126,138 L148,144 L156,200 L126,200 Z" fill="#dc2626" />
-    {/* Col V blanc */}
     <path d="M78,136 L100,158 L122,136" fill="none" stroke="#e2e8f0" strokeWidth="6" />
     <path d="M84,135 L100,151 L116,135" fill="#d69e72" />
-    {/* Petit écusson KVK sur le cœur */}
     <circle cx="136" cy="166" r="11" fill="#ffffff" stroke="#dc2626" strokeWidth="2.5" />
     <path d="M131,170 L136,160 L141,170" fill="none" stroke="#dc2626" strokeWidth="2.5" />
-
-    {/* Cou */}
     <rect x="86" y="110" width="28" height="30" rx="10" fill="#c98e63" />
-
-    {/* Visage */}
     <path
       d="M64,74 C64,44 136,44 136,74 C136,106 122,124 100,124 C78,124 64,106 64,74 Z"
       fill="#d89d70"
     />
-    {/* Oreilles */}
     <ellipse cx="62" cy="84" rx="6" ry="10" fill="#c98e63" />
     <ellipse cx="138" cy="84" rx="6" ry="10" fill="#c98e63" />
-
-    {/* Cheveux bruns coiffés */}
     <path
       d="M62,74 C60,42 78,28 104,30 C128,31 140,45 138,74 C135,58 126,49 102,49 C78,49 66,58 62,74 Z"
       fill="#1e1b18"
     />
-
-    {/* Sourcils & Yeux */}
     <path d="M74,72 Q83,68 92,72" fill="none" stroke="#1e1b18" strokeWidth="3" strokeLinecap="round" />
     <path d="M108,72 Q117,68 126,72" fill="none" stroke="#1e1b18" strokeWidth="3" strokeLinecap="round" />
     <circle cx="83" cy="80" r="4" fill="#1e1b18" />
     <circle cx="117" cy="80" r="4" fill="#1e1b18" />
     <circle cx="84" cy="79" r="1.2" fill="#ffffff" />
     <circle cx="118" cy="79" r="1.2" fill="#ffffff" />
-
-    {/* Nez & Sourire */}
     <path d="M100,82 L97,95 L103,96" fill="none" stroke="#b5764c" strokeWidth="2.5" strokeLinecap="round" />
     <path
       d="M85,103 Q100,114 115,103"
@@ -460,7 +437,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
         }}
         className={`touch-pan-y relative w-[272px] sm:w-[296px] rounded-t-[36px] rounded-b-[44px] p-1 bg-gradient-to-br ${style.bg} border-2 ${style.border} ${style.glow} overflow-hidden cursor-pointer`}
       >
-        {/* Effet de brillance dynamique */}
         <div
           className="pointer-events-none absolute inset-0 z-20 transition-opacity duration-300"
           style={{
@@ -469,7 +445,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
           }}
         />
 
-        {/* Fond artistique style EA FC Hero Néon */}
         {style.neonType === 'hero' && (
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
             <div className="absolute -top-6 -right-8 w-48 h-48 rounded-full bg-cyan-400/35 blur-2xl" />
@@ -520,7 +495,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
           </div>
         )}
 
-        {/* Fond artistique KVK Feu */}
         {style.neonType === 'kvk' && (
           <div className="absolute inset-0 pointer-events-none overflow-hidden">
             <div className="absolute top-6 right-0 w-44 h-44 rounded-full bg-red-500/40 blur-2xl" />
@@ -539,7 +513,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
           </div>
         )}
 
-        {/* Motif géométrique futuriste FC 27 pour les autres paliers */}
         {style.neonType !== 'hero' && style.neonType !== 'kvk' && (
           <div className="absolute inset-0 opacity-20 pointer-events-none">
             <svg className="w-full h-full" viewBox="0 0 300 420" fill="none">
@@ -551,16 +524,12 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
           </div>
         )}
 
-        {/* Contenu interne de la carte */}
         <div className="relative z-10 px-4 pt-3.5 pb-4 flex flex-col items-center">
-          {/* Bandeau supérieur Palier */}
           <div className={`px-3 py-0.5 rounded-full text-[10px] font-black tracking-widest uppercase border ${style.badgeBg} ${style.accent} mb-2`}>
             {style.label}
           </div>
 
-          {/* Zone supérieure : GEN + Poste à gauche / Photo du joueur à droite */}
           <div className="w-full flex items-center justify-between px-1">
-            {/* Colonne Note & Infos */}
             <div className="flex flex-col items-center">
               <span className={`text-5xl font-black leading-none tracking-tighter drop-shadow ${style.text}`}>
                 {gen}
@@ -571,7 +540,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
 
               <div className={`w-8 h-[1.5px] my-1 ${style.divider}`} />
 
-              {/* Drapeau du Maroc */}
               <div
                 className="rounded-[4px] overflow-hidden shadow-md border border-white/40"
                 title="Nationalité : Maroc"
@@ -581,7 +549,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
 
               <div className={`w-8 h-[1.5px] my-1 ${style.divider}`} />
 
-              {/* Écusson KV Kortrijk */}
               <div
                 className="w-10 h-10 rounded-full bg-white shadow-md flex items-center justify-center p-0.5 border border-red-600/40"
                 title={player.club}
@@ -589,13 +556,11 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
                 <KvKortrijkLogo className="w-9 h-9" />
               </div>
 
-              {/* Numéro de maillot */}
               <span className={`text-xs font-black mt-1 px-2 py-0.5 rounded bg-black/30 ${style.text}`}>
                 #{player.number}
               </span>
             </div>
 
-            {/* Portrait Joueur */}
             <div className="relative w-[132px] h-[132px] sm:w-[144px] sm:h-[144px] flex items-end justify-center">
               <div className="absolute inset-2 rounded-full bg-gradient-to-t from-black/40 via-white/10 to-transparent blur-md" />
               {player.photo && player.photo.startsWith('data:image') ? (
@@ -612,7 +577,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
             </div>
           </div>
 
-          {/* Nom du joueur & Club */}
           <div className="w-full text-center mt-2">
             <h2 className={`text-2xl font-black tracking-wider uppercase truncate drop-shadow ${style.text}`}>
               {player.name || 'JOUEUR U9'}
@@ -627,7 +591,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
 
           <div className={`w-4/5 h-[1.5px] my-2 ${style.divider}`} />
 
-          {/* Grille des 6 statistiques EA FC */}
           <div className="w-full grid grid-cols-2 gap-x-6 gap-y-1 px-3">
             <div className="flex items-center justify-between">
               <span className={`text-base font-black ${style.text}`}>{stats.vit}</span>
@@ -657,7 +620,6 @@ const EaFcCard = ({ player, stats, gen, weakFootStars, cardTier }) => {
 
           <div className={`w-3/5 h-[1px] my-2 ${style.divider}`} />
 
-          {/* Pied fort & Étoiles mauvais pied */}
           <div className="flex items-center justify-center gap-2.5 text-[11px] font-bold">
             <span className="px-2 py-0.5 rounded bg-black/30 text-white/90">
               Pied fort : <strong className={style.accent}>{player.strongFoot}</strong>
@@ -1549,7 +1511,6 @@ export default function App() {
 
         {/* --- CONTENU PRINCIPAL PAR ONGLET --- */}
         <main className="flex-1 px-3.5 pt-3.5 space-y-4">
-          {/* ONGLET 1 : MA CARTE EA FC 27 */}
           {activeTab === 'card' && (
             <div className="space-y-4">
               <EaFcCard
@@ -1641,7 +1602,6 @@ export default function App() {
             </div>
           )}
 
-          {/* ONGLET 2 : JOURNAL DES MATCHS */}
           {activeTab === 'matches' && (
             <div className="space-y-4">
               <div className="flex items-center justify-between gap-2">
@@ -2024,7 +1984,6 @@ export default function App() {
             </div>
           )}
 
-          {/* ONGLET 3 : OBJECTIFS & DÉFIS U9 */}
           {activeTab === 'goals' && (
             <div className="space-y-4">
               <div className="flex items-center justify-between gap-2">
@@ -2375,7 +2334,6 @@ export default function App() {
             </div>
           )}
 
-          {/* ONGLET 4 : PRIMES & CAGNOTTE (€) */}
           {activeTab === 'cagnotte' && (
             <div className="space-y-4">
               <div className="flex items-center justify-between">
@@ -2522,7 +2480,6 @@ export default function App() {
             </div>
           )}
 
-          {/* ONGLET 5 : PROGRESSION & COURBE DE FORME */}
           {activeTab === 'progress' && (
             <div className="space-y-4">
               <div>
